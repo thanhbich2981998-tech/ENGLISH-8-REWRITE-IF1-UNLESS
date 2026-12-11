@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Ôn Tập Rewrite English 8 – 200 Câu</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      font-family: 'Inter', sans-serif;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      height: 100dvh;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background: linear-gradient(145deg, #f0f6ff 0%, #f8fafc 50%, #eef4ff 100%);
+      color: #0f172a;
+    }
+
+    /* 3D Card & Tactile Button Depth */
+    .card-3d {
+      background: rgba(255, 255, 255, 0.95);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      box-shadow:
+        0 10px 25px -5px rgba(15, 23, 42, 0.08),
+        0 4px 10px -2px rgba(15, 23, 42, 0.04),
+        inset 0 1px 0 rgba(255, 255, 255, 1);
+      backdrop-filter: blur(8px);
+    }
+
+    .btn-3d {
+      transition: transform 0.12s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.12s ease, filter 0.12s ease;
+      user-select: none;
+    }
+    .btn-3d:active {
+      transform: translateY(3px);
+    }
+
+    /* Blue Button */
+    .btn-blue {
+      background: linear-gradient(180deg, #3b82f6 0%, #2563eb 100%);
+      box-shadow: 0 4px 0 #1d4ed8, 0 6px 12px rgba(37, 99, 235, 0.25);
+      color: #ffffff;
+    }
+    .btn-blue:active {
+      box-shadow: 0 1px 0 #1d4ed8, 0 2px 6px rgba(37, 99, 235, 0.2);
+    }
+
+    /* Green Button */
+    .btn-green {
+      background: linear-gradient(180deg, #22c55e 0%, #16a34a 100%);
+      box-shadow: 0 4px 0 #15803d, 0 6px 12px rgba(22, 163, 74, 0.25);
+      color: #ffffff;
+    }
+    .btn-green:active {
+      box-shadow: 0 1px 0 #15803d, 0 2px 6px rgba(22, 163, 74, 0.2);
+    }
+
+    /* Orange-Red Button */
+    .btn-orange {
+      background: linear-gradient(180deg, #f97316 0%, #ea580c 100%);
+      box-shadow: 0 4px 0 #c2410c, 0 6px 12px rgba(234, 88, 12, 0.25);
+      color: #ffffff;
+    }
+    .btn-orange:active {
+      box-shadow: 0 1px 0 #c2410c, 0 2px 6px rgba(234, 88, 12, 0.2);
+    }
+
+    /* Yellow / Amber Button */
+    .btn-yellow {
+      background: linear-gradient(180deg, #facc15 0%, #eab308 100%);
+      box-shadow: 0 4px 0 #ca8a04, 0 6px 12px rgba(234, 179, 8, 0.25);
+      color: #422006;
+    }
+    .btn-yellow:active {
+      box-shadow: 0 1px 0 #ca8a04, 0 2px 6px rgba(234, 179, 8, 0.2);
+    }
+
+    /* Neutral / Soft 3D Button */
+    .btn-slate {
+      background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+      border: 1px solid #cbd5e1;
+      box-shadow: 0 4px 0 #cbd5e1, 0 5px 10px rgba(15, 23, 42, 0.06);
+      color: #334155;
+    }
+    .btn-slate:active {
+      box-shadow: 0 1px 0 #cbd5e1, 0 2px 4px rgba(15, 23, 42, 0.05);
+    }
+
+    /* 3D Recessed Input Field */
+    .input-recessed {
+      background: #f8fafc;
+      border: 2px solid #cbd5e1;
+      box-shadow: inset 0 2px 5px rgba(15, 23, 42, 0.07);
+      transition: all 0.2s ease;
+    }
+    .input-recessed:focus {
+      outline: none;
+      background: #ffffff;
+      border-color: #3b82f6;
+      box-shadow: inset 0 2px 4px rgba(59, 130, 246, 0.08), 0 0 0 3px rgba(59, 130, 246, 0.15);
+    }
+
+    /* Hide scrollbar inside small support box if needed */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="flex flex-col items-center justify-between w-full h-full px-3 py-2.5 sm:py-4 select-none">
+
+  <!-- Main App Container: Mobile-First Single-Screen Fit -->
+  <div class="w-full max-w-lg h-full flex flex-col justify-between gap-2">
+
+    <!-- 1. Top Header & 4-Mode Selector -->
+    <header class="flex flex-col gap-1.5 shrink-0">
+      <div class="flex items-center justify-between px-1">
+        <div class="flex items-center gap-2">
+          <span class="inline-flex items-center justify-center w-7 h-7 rounded-xl bg-blue-600 text-white font-extrabold text-xs shadow-sm">E8</span>
+          <h1 class="text-sm sm:text-base font-extrabold tracking-tight text-slate-800">REWRITE ENGLISH 8</h1>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <span id="scoreBadge" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-700 border border-emerald-200">
+            Đúng: 0/200
+          </span>
+          <span id="counterBadge" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-100 text-blue-700 border border-blue-200">
+            Câu 1/50
+          </span>
+        </div>
+      </div>
+
+      <!-- 4 Category Tabs -->
+      <nav class="grid grid-cols-4 gap-1.5" aria-label="Chọn dạng bài">
+        <button onclick="selectType(0)" id="tab-0" class="btn-3d py-1.5 px-1 rounded-xl text-[11px] sm:text-xs font-bold text-center truncate">
+          1. OR → IF
+        </button>
+        <button onclick="selectType(1)" id="tab-1" class="btn-3d py-1.5 px-1 rounded-xl text-[11px] sm:text-xs font-bold text-center truncate">
+          2. OR → UNLESS
+        </button>
+        <button onclick="selectType(2)" id="tab-2" class="btn-3d py-1.5 px-1 rounded-xl text-[11px] sm:text-xs font-bold text-center truncate">
+          3. IF → UNLESS
+        </button>
+        <button onclick="selectType(3)" id="tab-3" class="btn-3d py-1.5 px-1 rounded-xl text-[11px] sm:text-xs font-bold text-center truncate">
+          4. UNLESS → IF
+        </button>
+      </nav>
+    </header>
+
+    <!-- 2. Main 3D Question & Blank Card -->
+    <main class="card-3d rounded-3xl p-3.5 sm:p-5 flex-1 flex flex-col justify-between min-h-0">
+      
+      <!-- Question Section -->
+      <div class="flex flex-col gap-1.5">
+        <div class="flex items-center justify-between">
+          <span id="typeLabel" class="text-[11px] font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-2.5 py-0.5 rounded-lg border border-blue-100">
+            Dạng 1: OR → IF
+          </span>
+          <button onclick="openJumpModal()" class="text-[11px] font-semibold text-slate-500 hover:text-blue-600 underline decoration-dotted">
+            Chọn câu #
+          </button>
+        </div>
+
+        <!-- Original Sentence -->
+        <p id="questionText" class="text-base sm:text-lg font-bold text-slate-800 leading-snug select-text mt-0.5">
+          1. Hurry up, or you will miss the bus.
+        </p>
+      </div>
+
+      <!-- Starter Word + Large BLANK Input -->
+      <div class="flex flex-col gap-1.5 my-auto">
+        <div class="flex items-center gap-1.5">
+          <span class="text-lg sm:text-xl font-extrabold text-blue-600">→</span>
+          <span id="starterWord" class="text-base sm:text-lg font-extrabold text-slate-900 bg-amber-100/80 border border-amber-200 px-2.5 py-0.5 rounded-lg">
+            If
+          </span>
+          <span class="text-xs text-slate-400 font-medium">(nhập phần còn lại)</span>
+        </div>
+
+        <textarea
+          id="answerInput"
+          rows="2"
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="off"
+          spellcheck="false"
+          placeholder="Nhập câu trả lời tại đây..."
+          class="input-recessed w-full rounded-2xl p-3 text-base sm:text-lg font-semibold text-slate-900 resize-none leading-snug"
+        ></textarea>
+      </div>
+
+      <!-- Feedback / Answer / Translation / Formula Area -->
+      <div id="infoPanel" class="flex flex-col gap-1.5 min-h-[64px] max-h-[125px] overflow-y-auto no-scrollbar">
+        <!-- Result Box (Hidden until CHECK) -->
+        <div id="resultBox" class="hidden rounded-2xl p-2.5 text-xs sm:text-sm border">
+          <div id="resultStatus" class="font-extrabold flex items-center gap-1.5"></div>
+          <div id="correctAnswerText" class="font-semibold mt-0.5 select-text leading-snug"></div>
+        </div>
+
+        <!-- Translation & Formula Box (Toggled by Yellow Button) -->
+        <div id="helperBox" class="hidden rounded-2xl p-2.5 bg-amber-50/90 border border-amber-200 text-xs sm:text-sm text-slate-700">
+          <div class="flex items-start gap-1.5">
+            <span class="font-bold text-amber-700 shrink-0">Dịch:</span>
+            <span id="viTranslation" class="font-medium text-slate-800"></span>
+          </div>
+          <div class="flex items-start gap-1.5 mt-1 pt-1 border-t border-amber-200/70">
+            <span class="font-bold text-blue-700 shrink-0">Công thức:</span>
+            <span id="formulaText" class="font-semibold text-blue-900"></span>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- 3. Bottom Action & Navigation Controls (All Side-by-Side, Zero Scroll) -->
+    <footer class="flex flex-col gap-2 shrink-0 pb-0.5">
+      
+      <!-- Row 1: CHECK (Green) & DỊCH + CÔNG THỨC (Yellow) & XÓA (Orange-Red) -->
+      <div class="grid grid-cols-12 gap-2">
+        <button onclick="checkAnswer()" id="checkBtn" class="col-span-5 btn-3d btn-green py-3 px-2 rounded-2xl font-extrabold text-sm sm:text-base tracking-wide flex items-center justify-center gap-1.5">
+          <span>✓ CHECK</span>
+        </button>
+
+        <button onclick="toggleHelper()" id="helperBtn" class="col-span-5 btn-3d btn-yellow py-3 px-2 rounded-2xl font-extrabold text-xs sm:text-sm tracking-tight flex items-center justify-center gap-1">
+          <span>💡 DỊCH & CT</span>
+        </button>
+
+        <button onclick="clearInput()" title="Làm lại câu này" class="col-span-2 btn-3d btn-orange py-3 px-1 rounded-2xl font-extrabold text-xs sm:text-sm flex items-center justify-center">
+          ↺
+        </button>
+      </div>
+
+      <!-- Row 2: BACK & NEXT Side-by-Side -->
+      <div class="grid grid-cols-2 gap-2.5">
+        <button onclick="prevQuestion()" id="backBtn" class="btn-3d btn-slate py-2.5 px-4 rounded-2xl font-extrabold text-sm sm:text-base flex items-center justify-center gap-1.5">
+          <span>← BACK</span>
+        </button>
+
+        <button onclick="nextQuestion()" id="nextBtn" class="btn-3d btn-blue py-2.5 px-4 rounded-2xl font-extrabold text-sm sm:text-base flex items-center justify-center gap-1.5">
+          <span>NEXT →</span>
+        </button>
+      </div>
+
+    </footer>
+
+  </div>
+
+  <!-- Quick Question Jump Modal (1-50) -->
+  <div id="jumpModal" class="hidden fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="card-3d rounded-3xl p-4 w-full max-w-sm flex flex-col gap-3">
+      <div class="flex items-center justify-between">
+        <h2 class="font-extrabold text-sm text-slate-800">Chọn nhanh câu hỏi (1 – 50)</h2>
+        <button onclick="closeJumpModal()" class="w-7 h-7 rounded-full bg-slate-100 text-slate-600 font-bold text-sm">✕</button>
+      </div>
+      <div id="jumpGrid" class="grid grid-cols-10 gap-1.5 max-h-64 overflow-y-auto p-0.5"></div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * DỮ LIỆU 200 CÂU SENTENCE TRANSFORMATION – ENGLISH 8
+     * Gồm 4 dạng, mỗi dạng 50 câu chuẩn chương trình Tiếng Anh 8.
+     */
+    const RAW_DATA = [
+      // ================= DẠNG 1: OR -> IF =================
+      {
+        id: 1,
+        name: "Dạng 1: OR → IF",
+        starter: "If",
+        formula: "V1..., or S + will + V0  ⇔  If + S + don't/doesn't + V0, S + will + V0 (Hoặc Don't V0... → If + S + V(s/es)...)",
+        items: [
+          { q: "Hurry up, or you will miss the bus.", a: ["you don't hurry up, you will miss the bus.", "you do not hurry up, you will miss the bus."], vi: "Nhanh lên, nếu không bạn sẽ lỡ xe buýt." },
+          { q: "Study harder, or you will fail the exam.", a: ["you don't study harder, you will fail the exam.", "you do not study harder, you will fail the exam."], vi: "Học chăm chỉ hơn, nếu không bạn sẽ trượt kỳ thi." },
+          { q: "Get up early, or you will be late for school.", a: ["you don't get up early, you will be late for school.", "you do not get up early, you will be late for school."], vi: "Dậy sớm đi, nếu không bạn sẽ bị muộn học." },
+          { q: "Take an umbrella, or you will get wet.", a: ["you don't take an umbrella, you will get wet.", "you do not take an umbrella, you will get wet."], vi: "Mang theo ô đi, nếu không bạn sẽ bị ướt." },
+          { q: "Wear a warm coat, or you will catch a cold.", a: ["you don't wear a warm coat, you will catch a cold.", "you do not wear a warm coat, you will catch a cold."], vi: "Mặc áo khoác ấm vào, nếu không bạn sẽ bị cảm lạnh." },
+          { q: "Be careful, or you will make mistakes.", a: ["you aren't careful, you will make mistakes.", "you are not careful, you will make mistakes."], vi: "Hãy cẩn thận, nếu không bạn sẽ mắc lỗi." },
+          { q: "Save your money, or you will have nothing to spend.", a: ["you don't save your money, you will have nothing to spend.", "you do not save your money, you will have nothing to spend."], vi: "Tiết kiệm tiền đi, nếu không bạn sẽ chẳng có gì để tiêu." },
+          { q: "Leave now, or you will miss the train.", a: ["you don't leave now, you will miss the train.", "you do not leave now, you will miss the train."], vi: "Rời đi ngay bây giờ, nếu không bạn sẽ lỡ chuyến tàu." },
+          { q: "Follow the instructions, or you will do the exercise incorrectly.", a: ["you don't follow the instructions, you will do the exercise incorrectly.", "you do not follow the instructions, you will do the exercise incorrectly."], vi: "Làm theo hướng dẫn, nếu không bạn sẽ làm bài tập sai." },
+          { q: "Practise speaking English every day, or you won't improve your pronunciation.", a: ["you don't practise speaking English every day, you won't improve your pronunciation.", "you do not practise speaking English every day, you will not improve your pronunciation."], vi: "Luyện nói tiếng Anh mỗi ngày, nếu không bạn sẽ không cải thiện được phát âm." },
+          { q: "Eat more vegetables, or you will not stay healthy.", a: ["you don't eat more vegetables, you will not stay healthy.", "you do not eat more vegetables, you won't stay healthy."], vi: "Ăn nhiều rau hơn, nếu không bạn sẽ không giữ được sức khỏe." },
+          { q: "Turn off the lights, or you will waste electricity.", a: ["you don't turn off the lights, you will waste electricity.", "you do not turn off the lights, you will waste electricity."], vi: "Tắt đèn đi, nếu không bạn sẽ lãng phí điện." },
+          { q: "Keep quiet, or you will disturb the baby.", a: ["you don't keep quiet, you will disturb the baby.", "you do not keep quiet, you will disturb the baby."], vi: "Giữ im lặng đi, nếu không bạn sẽ làm phiền em bé." },
+          { q: "Bring your dictionary, or you won't understand some new words.", a: ["you don't bring your dictionary, you won't understand some new words.", "you do not bring your dictionary, you will not understand some new words."], vi: "Mang theo từ điển của bạn, nếu không bạn sẽ không hiểu một số từ mới." },
+          { q: "Listen carefully, or you will not understand the lesson.", a: ["you don't listen carefully, you will not understand the lesson.", "you do not listen carefully, you won't understand the lesson."], vi: "Lắng nghe cẩn thận, nếu không bạn sẽ không hiểu bài." },
+          { q: "Don't stay up late, or you will feel tired tomorrow.", a: ["you stay up late, you will feel tired tomorrow."], vi: "Đừng thức khuya, nếu không ngày mai bạn sẽ cảm thấy mệt mỏi." },
+          { q: "Don't eat too much fast food, or you will gain weight.", a: ["you eat too much fast food, you will gain weight."], vi: "Đừng ăn quá nhiều đồ ăn nhanh, nếu không bạn sẽ tăng cân." },
+          { q: "Don't play computer games too much, or you will have no time for homework.", a: ["you play computer games too much, you will have no time for homework."], vi: "Đừng chơi trò chơi điện tử quá nhiều, nếu không bạn sẽ không có thời gian làm bài tập." },
+          { q: "Don't throw rubbish into the river, or you will pollute the water.", a: ["you throw rubbish into the river, you will pollute the water."], vi: "Đừng vứt rác xuống sông, nếu không bạn sẽ làm ô nhiễm nguồn nước." },
+          { q: "Don't forget your homework, or your teacher will be angry.", a: ["you forget your homework, your teacher will be angry."], vi: "Đừng quên bài tập về nhà, nếu không giáo viên của bạn sẽ tức giận." },
+          { q: "Respect other people's customs, or you will offend them.", a: ["you don't respect other people's customs, you will offend them.", "you do not respect other people's customs, you will offend them."], vi: "Tôn trọng phong tục của người khác, nếu không bạn sẽ xúc phạm họ." },
+          { q: "Ask your teacher for help, or you won't understand this grammar point.", a: ["you don't ask your teacher for help, you won't understand this grammar point.", "you do not ask your teacher for help, you will not understand this grammar point."], vi: "Nhờ giáo viên giúp đỡ, nếu không bạn sẽ không hiểu điểm ngữ pháp này." },
+          { q: "Take part in community activities, or you won't make new friends.", a: ["you don't take part in community activities, you won't make new friends.", "you do not take part in community activities, you will not make new friends."], vi: "Tham gia các hoạt động cộng đồng, nếu không bạn sẽ không kết được bạn mới." },
+          { q: "Protect the environment, or we will lose many natural resources.", a: ["we don't protect the environment, we will lose many natural resources.", "you don't protect the environment, we will lose many natural resources."], vi: "Bảo vệ môi trường, nếu không chúng ta sẽ mất nhiều tài nguyên thiên nhiên." },
+          { q: "Plant more trees, or the air will become more polluted.", a: ["we don't plant more trees, the air will become more polluted.", "you don't plant more trees, the air will become more polluted."], vi: "Trồng nhiều cây xanh hơn, nếu không không khí sẽ trở nên ô nhiễm hơn." },
+          { q: "Don't waste food, or you will have to buy more.", a: ["you waste food, you will have to buy more."], vi: "Đừng lãng phí thức ăn, nếu không bạn sẽ phải mua thêm." },
+          { q: "Don't speak loudly in the library, or you will disturb other readers.", a: ["you speak loudly in the library, you will disturb other readers."], vi: "Đừng nói to trong thư viện, nếu không bạn sẽ làm phiền những độc giả khác." },
+          { q: "Don't use your phone while studying, or you won't concentrate on your lessons.", a: ["you use your phone while studying, you won't concentrate on your lessons.", "you use your phone while studying, you will not concentrate on your lessons."], vi: "Đừng dùng điện thoại khi đang học, nếu không bạn sẽ không tập trung vào bài học." },
+          { q: "Check your answers carefully, or you will lose marks.", a: ["you don't check your answers carefully, you will lose marks.", "you do not check your answers carefully, you will lose marks."], vi: "Kiểm tra đáp án cẩn thận, nếu không bạn sẽ bị mất điểm." },
+          { q: "Wear a helmet, or you may get hurt in an accident.", a: ["you don't wear a helmet, you may get hurt in an accident.", "you do not wear a helmet, you may get hurt in an accident."], vi: "Đội mũ bảo hiểm vào, nếu không bạn có thể bị thương khi gặp tai nạn." },
+          { q: "Read more books, or you won't improve your vocabulary.", a: ["you don't read more books, you won't improve your vocabulary.", "you do not read more books, you will not improve your vocabulary."], vi: "Đọc nhiều sách hơn, nếu không bạn sẽ không cải thiện được vốn từ vựng." },
+          { q: "Help your parents with the housework, or they will have to do everything themselves.", a: ["you don't help your parents with the housework, they will have to do everything themselves.", "you do not help your parents with the housework, they will have to do everything themselves."], vi: "Giúp bố mẹ làm việc nhà, nếu không họ sẽ phải tự làm mọi thứ." },
+          { q: "Join the traditional festival, or you won't learn much about local culture.", a: ["you don't join the traditional festival, you won't learn much about local culture.", "you do not join the traditional festival, you will not learn much about local culture."], vi: "Tham gia lễ hội truyền thống, nếu không bạn sẽ không biết nhiều về văn hóa địa phương." },
+          { q: "Don't cut down too many trees, or many animals will lose their homes.", a: ["you cut down too many trees, many animals will lose their homes.", "people cut down too many trees, many animals will lose their homes."], vi: "Đừng chặt quá nhiều cây, nếu không nhiều loài động vật sẽ mất nơi ở." },
+          { q: "Don't make noise, or the students will not be able to concentrate.", a: ["you make noise, the students will not be able to concentrate.", "you make noise, the students won't be able to concentrate."], vi: "Đừng làm ồn, nếu không học sinh sẽ không thể tập trung." },
+          { q: "Bring enough water, or you will feel thirsty during the trip.", a: ["you don't bring enough water, you will feel thirsty during the trip.", "you do not bring enough water, you will feel thirsty during the trip."], vi: "Mang đủ nước theo, nếu không bạn sẽ cảm thấy khát trong suốt chuyến đi." },
+          { q: "Don't drive too fast, or you may cause an accident.", a: ["you drive too fast, you may cause an accident."], vi: "Đừng lái xe quá nhanh, nếu không bạn có thể gây tai nạn." },
+          { q: "Keep your room tidy, or your parents will complain.", a: ["you don't keep your room tidy, your parents will complain.", "you do not keep your room tidy, your parents will complain."], vi: "Giữ phòng gọn gàng, nếu không bố mẹ bạn sẽ phàn nàn." },
+          { q: "Do your homework regularly, or you won't get good marks.", a: ["you don't do your homework regularly, you won't get good marks.", "you do not do your homework regularly, you will not get good marks."], vi: "Làm bài tập về nhà thường xuyên, nếu không bạn sẽ không đạt điểm cao." },
+          { q: "Don't spend too much time watching TV, or you won't have time for outdoor activities.", a: ["you spend too much time watching TV, you won't have time for outdoor activities.", "you spend too much time watching TV, you will not have time for outdoor activities."], vi: "Đừng dành quá nhiều thời gian xem TV, nếu không bạn sẽ không có thời gian cho các hoạt động ngoài trời." },
+          { q: "Take care of your health, or you may become ill.", a: ["you don't take care of your health, you may become ill.", "you do not take care of your health, you may become ill."], vi: "Chăm sóc sức khỏe của bạn, nếu không bạn có thể bị ốm." },
+          { q: "Don't forget to lock the door, or someone may enter the house.", a: ["you forget to lock the door, someone may enter the house."], vi: "Đừng quên khóa cửa, nếu không ai đó có thể lẻn vào nhà." },
+          { q: "Learn about different ethnic groups, or you won't understand their traditions.", a: ["you don't learn about different ethnic groups, you won't understand their traditions.", "you do not learn about different ethnic groups, you will not understand their traditions."], vi: "Tìm hiểu về các dân tộc khác nhau, nếu không bạn sẽ không hiểu truyền thống của họ." },
+          { q: "Don't litter in public places, or the environment will become dirty.", a: ["you litter in public places, the environment will become dirty."], vi: "Đừng xả rác nơi công cộng, nếu không môi trường sẽ trở nên bẩn thỉu." },
+          { q: "Be friendly to your neighbours, or you won't have a good relationship with them.", a: ["you aren't friendly to your neighbours, you won't have a good relationship with them.", "you are not friendly to your neighbours, you will not have a good relationship with them."], vi: "Hãy thân thiện với hàng xóm, nếu không bạn sẽ không có mối quan hệ tốt với họ." },
+          { q: "Prepare carefully for the exam, or you won't get high marks.", a: ["you don't prepare carefully for the exam, you won't get high marks.", "you do not prepare carefully for the exam, you will not get high marks."], vi: "Chuẩn bị kỹ cho kỳ thi, nếu không bạn sẽ không đạt điểm cao." },
+          { q: "Don't use plastic bags too often, or you will increase environmental pollution.", a: ["you use plastic bags too often, you will increase environmental pollution."], vi: "Đừng dùng túi ni-lông quá thường xuyên, nếu không bạn sẽ làm tăng ô nhiễm môi trường." },
+          { q: "Follow the traffic rules, or you may have an accident.", a: ["you don't follow the traffic rules, you may have an accident.", "you do not follow the traffic rules, you may have an accident."], vi: "Tuân thủ luật giao thông, nếu không bạn có thể gặp tai nạn." },
+          { q: "Don't spend all your free time playing games, or you won't have time to help your family.", a: ["you spend all your free time playing games, you won't have time to help your family.", "you spend all your free time playing games, you will not have time to help your family."], vi: "Đừng dành hết thời gian rảnh để chơi game, nếu không bạn sẽ không có thời gian giúp đỡ gia đình." },
+          { q: "Practise the new words regularly, or you will forget them.", a: ["you don't practise the new words regularly, you will forget them.", "you do not practise the new words regularly, you will forget them."], vi: "Ôn luyện từ mới thường xuyên, nếu không bạn sẽ quên chúng." }
+        ]
+      },
+
+      // ================= DẠNG 2: OR -> UNLESS =================
+      {
+        id: 2,
+        name: "Dạng 2: OR → UNLESS",
+        starter: "Unless",
+        formula: "V1..., or S + will + V0  ⇔  Unless + S + V1 (khẳng định), S + will + V0 (Lưu ý: Don't V0 → Unless + S + stop/avoid + V-ing...)",
+        items: [
+          { q: "Hurry up, or you will miss the bus.", a: ["you hurry up, you will miss the bus."], vi: "Nhanh lên, nếu không bạn sẽ lỡ xe buýt." },
+          { q: "Study harder, or you will fail the exam.", a: ["you study harder, you will fail the exam."], vi: "Học chăm chỉ hơn, nếu không bạn sẽ trượt kỳ thi." },
+          { q: "Get up early, or you will be late for school.", a: ["you get up early, you will be late for school."], vi: "Dậy sớm đi, nếu không bạn sẽ bị muộn học." },
+          { q: "Take an umbrella, or you will get wet.", a: ["you take an umbrella, you will get wet."], vi: "Mang theo ô đi, nếu không bạn sẽ bị ướt." },
+          { q: "Wear a warm coat, or you will catch a cold.", a: ["you wear a warm coat, you will catch a cold."], vi: "Mặc áo khoác ấm vào, nếu không bạn sẽ bị cảm lạnh." },
+          { q: "Be careful, or you will make mistakes.", a: ["you are careful, you will make mistakes."], vi: "Hãy cẩn thận, nếu không bạn sẽ mắc lỗi." },
+          { q: "Save your money, or you will have nothing to spend.", a: ["you save your money, you will have nothing to spend."], vi: "Tiết kiệm tiền đi, nếu không bạn sẽ chẳng có gì để tiêu." },
+          { q: "Leave now, or you will miss the train.", a: ["you leave now, you will miss the train."], vi: "Rời đi ngay bây giờ, nếu không bạn sẽ lỡ chuyến tàu." },
+          { q: "Follow the instructions, or you will do the exercise incorrectly.", a: ["you follow the instructions, you will do the exercise incorrectly."], vi: "Làm theo hướng dẫn, nếu không bạn sẽ làm bài tập sai." },
+          { q: "Practise speaking English every day, or you won't improve your pronunciation.", a: ["you practise speaking English every day, you won't improve your pronunciation.", "you practise speaking English every day, you will not improve your pronunciation."], vi: "Luyện nói tiếng Anh mỗi ngày, nếu không bạn sẽ không cải thiện được phát âm." },
+          { q: "Eat more vegetables, or you will not stay healthy.", a: ["you eat more vegetables, you will not stay healthy.", "you eat more vegetables, you won't stay healthy."], vi: "Ăn nhiều rau hơn, nếu không bạn sẽ không giữ được sức khỏe." },
+          { q: "Turn off the lights, or you will waste electricity.", a: ["you turn off the lights, you will waste electricity."], vi: "Tắt đèn đi, nếu không bạn sẽ lãng phí điện." },
+          { q: "Keep quiet, or you will disturb the baby.", a: ["you keep quiet, you will disturb the baby."], vi: "Giữ im lặng đi, nếu không bạn sẽ làm phiền em bé." },
+          { q: "Bring your dictionary, or you won't understand some new words.", a: ["you bring your dictionary, you won't understand some new words.", "you bring your dictionary, you will not understand some new words."], vi: "Mang theo từ điển của bạn, nếu không bạn sẽ không hiểu một số từ mới." },
+          { q: "Listen carefully, or you will not understand the lesson.", a: ["you listen carefully, you will not understand the lesson.", "you listen carefully, you won't understand the lesson."], vi: "Lắng nghe cẩn thận, nếu không bạn sẽ không hiểu bài." },
+          { q: "Don't stay up late, or you will feel tired tomorrow.", a: ["you avoid staying up late, you will feel tired tomorrow.", "you stop staying up late, you will feel tired tomorrow.", "you don't stay up late, you will feel tired tomorrow."], vi: "Đừng thức khuya, nếu không ngày mai bạn sẽ cảm thấy mệt mỏi." },
+          { q: "Don't eat too much fast food, or you will gain weight.", a: ["you stop eating too much fast food, you will gain weight.", "you avoid eating too much fast food, you will gain weight."], vi: "Đừng ăn quá nhiều đồ ăn nhanh, nếu không bạn sẽ tăng cân." },
+          { q: "Don't play computer games too much, or you will have no time for homework.", a: ["you stop playing computer games too much, you will have no time for homework.", "you limit your time playing computer games, you will have no time for homework."], vi: "Đừng chơi trò chơi điện tử quá nhiều, nếu không bạn sẽ không có thời gian làm bài tập." },
+          { q: "Don't throw rubbish into the river, or you will pollute the water.", a: ["you stop throwing rubbish into the river, you will pollute the water.", "you avoid throwing rubbish into the river, you will pollute the water."], vi: "Đừng vứt rác xuống sông, nếu không bạn sẽ làm ô nhiễm nguồn nước." },
+          { q: "Don't forget your homework, or your teacher will be angry.", a: ["you remember to do your homework, your teacher will be angry.", "you remember your homework, your teacher will be angry."], vi: "Đừng quên bài tập về nhà, nếu không giáo viên của bạn sẽ tức giận." },
+          { q: "Respect other people's customs, or you will offend them.", a: ["you respect other people's customs, you will offend them."], vi: "Tôn trọng phong tục của người khác, nếu không bạn sẽ xúc phạm họ." },
+          { q: "Ask your teacher for help, or you won't understand this grammar point.", a: ["you ask your teacher for help, you won't understand this grammar point.", "you ask your teacher for help, you will not understand this grammar point."], vi: "Nhờ giáo viên giúp đỡ, nếu không bạn sẽ không hiểu điểm ngữ pháp này." },
+          { q: "Take part in community activities, or you won't make new friends.", a: ["you take part in community activities, you won't make new friends.", "you take part in community activities, you will not make new friends."], vi: "Tham gia các hoạt động cộng đồng, nếu không bạn sẽ không kết được bạn mới." },
+          { q: "Protect the environment, or we will lose many natural resources.", a: ["we protect the environment, we will lose many natural resources.", "you protect the environment, we will lose many natural resources."], vi: "Bảo vệ môi trường, nếu không chúng ta sẽ mất nhiều tài nguyên thiên nhiên." },
+          { q: "Plant more trees, or the air will become more polluted.", a: ["we plant more trees, the air will become more polluted.", "you plant more trees, the air will become more polluted."], vi: "Trồng nhiều cây xanh hơn, nếu không không khí sẽ trở nên ô nhiễm hơn." },
+          { q: "Don't waste food, or you will have to buy more.", a: ["you stop wasting food, you will have to buy more.", "you avoid wasting food, you will have to buy more."], vi: "Đừng lãng phí thức ăn, nếu không bạn sẽ phải mua thêm." },
+          { q: "Don't speak loudly in the library, or you will disturb other readers.", a: ["you stop speaking loudly in the library, you will disturb other readers.", "you speak quietly in the library, you will disturb other readers."], vi: "Đừng nói to trong thư viện, nếu không bạn sẽ làm phiền những độc giả khác." },
+          { q: "Don't use your phone while studying, or you won't concentrate on your lessons.", a: ["you stop using your phone while studying, you won't concentrate on your lessons.", "you avoid using your phone while studying, you will not concentrate on your lessons."], vi: "Đừng dùng điện thoại khi đang học, nếu không bạn sẽ không tập trung vào bài học." },
+          { q: "Check your answers carefully, or you will lose marks.", a: ["you check your answers carefully, you will lose marks."], vi: "Kiểm tra đáp án cẩn thận, nếu không bạn sẽ bị mất điểm." },
+          { q: "Wear a helmet, or you may get hurt in an accident.", a: ["you wear a helmet, you may get hurt in an accident."], vi: "Đội mũ bảo hiểm vào, nếu không bạn có thể bị thương khi gặp tai nạn." },
+          { q: "Read more books, or you won't improve your vocabulary.", a: ["you read more books, you won't improve your vocabulary.", "you read more books, you will not improve your vocabulary."], vi: "Đọc nhiều sách hơn, nếu không bạn sẽ không cải thiện được vốn từ vựng." },
+          { q: "Help your parents with the housework, or they will have to do everything themselves.", a: ["you help your parents with the housework, they will have to do everything themselves."], vi: "Giúp bố mẹ làm việc nhà, nếu không họ sẽ phải tự làm mọi thứ." },
+          { q: "Join the traditional festival, or you won't learn much about local culture.", a: ["you join the traditional festival, you won't learn much about local culture.", "you join the traditional festival, you will not learn much about local culture."], vi: "Tham gia lễ hội truyền thống, nếu không bạn sẽ không biết nhiều về văn hóa địa phương." },
+          { q: "Don't cut down too many trees, or many animals will lose their homes.", a: ["people stop cutting down too many trees, many animals will lose their homes.", "you stop cutting down too many trees, many animals will lose their homes."], vi: "Đừng chặt quá nhiều cây, nếu không nhiều loài động vật sẽ mất nơi ở." },
+          { q: "Don't make noise, or the students will not be able to concentrate.", a: ["you stop making noise, the students will not be able to concentrate.", "you keep quiet, the students won't be able to concentrate."], vi: "Đừng làm ồn, nếu không học sinh sẽ không thể tập trung." },
+          { q: "Bring enough water, or you will feel thirsty during the trip.", a: ["you bring enough water, you will feel thirsty during the trip."], vi: "Mang đủ nước theo, nếu không bạn sẽ cảm thấy khát trong suốt chuyến đi." },
+          { q: "Don't drive too fast, or you may cause an accident.", a: ["you stop driving too fast, you may cause an accident.", "you drive slowly, you may cause an accident."], vi: "Đừng lái xe quá nhanh, nếu không bạn có thể gây tai nạn." },
+          { q: "Keep your room tidy, or your parents will complain.", a: ["you keep your room tidy, your parents will complain."], vi: "Giữ phòng gọn gàng, nếu không bố mẹ bạn sẽ phàn nàn." },
+          { q: "Do your homework regularly, or you won't get good marks.", a: ["you do your homework regularly, you won't get good marks.", "you do your homework regularly, you will not get good marks."], vi: "Làm bài tập về nhà thường xuyên, nếu không bạn sẽ không đạt điểm cao." },
+          { q: "Don't spend too much time watching TV, or you won't have time for outdoor activities.", a: ["you stop spending too much time watching TV, you won't have time for outdoor activities.", "you reduce your time watching TV, you will not have time for outdoor activities."], vi: "Đừng dành quá nhiều thời gian xem TV, nếu không bạn sẽ không có thời gian cho các hoạt động ngoài trời." },
+          { q: "Take care of your health, or you may become ill.", a: ["you take care of your health, you may become ill."], vi: "Chăm sóc sức khỏe của bạn, nếu không bạn có thể bị ốm." },
+          { q: "Don't forget to lock the door, or someone may enter the house.", a: ["you remember to lock the door, someone may enter the house.", "you lock the door, someone may enter the house."], vi: "Đừng quên khóa cửa, nếu không ai đó có thể lẻn vào nhà." },
+          { q: "Learn about different ethnic groups, or you won't understand their traditions.", a: ["you learn about different ethnic groups, you won't understand their traditions.", "you learn about different ethnic groups, you will not understand their traditions."], vi: "Tìm hiểu về các dân tộc khác nhau, nếu không bạn sẽ không hiểu truyền thống của họ." },
+          { q: "Don't litter in public places, or the environment will become dirty.", a: ["you stop littering in public places, the environment will become dirty.", "you avoid littering in public places, the environment will become dirty."], vi: "Đừng xả rác nơi công cộng, nếu không môi trường sẽ trở nên bẩn thỉu." },
+          { q: "Be friendly to your neighbours, or you won't have a good relationship with them.", a: ["you are friendly to your neighbours, you won't have a good relationship with them.", "you are friendly to your neighbours, you will not have a good relationship with them."], vi: "Hãy thân thiện với hàng xóm, nếu không bạn sẽ không có mối quan hệ tốt với họ." },
+          { q: "Prepare carefully for the exam, or you won't get high marks.", a: ["you prepare carefully for the exam, you won't get high marks.", "you prepare carefully for the exam, you will not get high marks."], vi: "Chuẩn bị kỹ cho kỳ thi, nếu không bạn sẽ không đạt điểm cao." },
+          { q: "Don't use plastic bags too often, or you will increase environmental pollution.", a: ["you stop using plastic bags too often, you will increase environmental pollution.", "you avoid using plastic bags too often, you will increase environmental pollution."], vi: "Đừng dùng túi ni-lông quá thường xuyên, nếu không bạn sẽ làm tăng ô nhiễm môi trường." },
+          { q: "Follow the traffic rules, or you may have an accident.", a: ["you follow the traffic rules, you may have an accident."], vi: "Tuân thủ luật giao thông, nếu không bạn có thể gặp tai nạn." },
+          { q: "Don't spend all your free time playing games, or you won't have time to help your family.", a: ["you stop spending all your free time playing games, you won't have time to help your family.", "you avoid spending all your free time playing games, you will not have time to help your family."], vi: "Đừng dành hết thời gian rảnh để chơi game, nếu không bạn sẽ không có thời gian giúp đỡ gia đình." },
+          { q: "Practise the new words regularly, or you will forget them.", a: ["you practise the new words regularly, you will forget them."], vi: "Ôn luyện từ mới thường xuyên, nếu không bạn sẽ quên chúng." }
+        ]
+      },
+
+      // ================= DẠNG 3: IF -> UNLESS =================
+      {
+        id: 3,
+        name: "Dạng 3: IF → UNLESS",
+        starter: "Unless",
+        formula: "If + S + don't/doesn't + V0, S + will + V0  ⇔  Unless + S + V1(s/es), S + will + V0 (Nếu If khẳng định → đổi vế chính sang phủ định)",
+        items: [
+          { q: "If you don't hurry up, you will miss the bus.", a: ["you hurry up, you will miss the bus."], vi: "Nếu bạn không nhanh lên, bạn sẽ lỡ xe buýt." },
+          { q: "If you don't study harder, you will fail the exam.", a: ["you study harder, you will fail the exam."], vi: "Nếu bạn không học chăm chỉ hơn, bạn sẽ trượt kỳ thi." },
+          { q: "If you don't get up early, you will be late for school.", a: ["you get up early, you will be late for school."], vi: "Nếu bạn không dậy sớm, bạn sẽ bị muộn học." },
+          { q: "If you don't take an umbrella, you will get wet.", a: ["you take an umbrella, you will get wet."], vi: "Nếu bạn không mang ô, bạn sẽ bị ướt." },
+          { q: "If you don't wear a warm coat, you will catch a cold.", a: ["you wear a warm coat, you will catch a cold."], vi: "Nếu bạn không mặc áo khoác ấm, bạn sẽ bị cảm lạnh." },
+          { q: "If you aren't careful, you will make mistakes.", a: ["you are careful, you will make mistakes."], vi: "Nếu bạn không cẩn thận, bạn sẽ mắc lỗi." },
+          { q: "If you don't save your money, you will have nothing to spend.", a: ["you save your money, you will have nothing to spend."], vi: "Nếu bạn không tiết kiệm tiền, bạn sẽ không có gì để tiêu." },
+          { q: "If you don't leave now, you will miss the train.", a: ["you leave now, you will miss the train."], vi: "Nếu bạn không đi ngay bây giờ, bạn sẽ lỡ tàu." },
+          { q: "If you don't follow the instructions, you will do the exercise incorrectly.", a: ["you follow the instructions, you will do the exercise incorrectly."], vi: "Nếu bạn không làm theo hướng dẫn, bạn sẽ làm bài tập sai." },
+          { q: "If you don't practise speaking English every day, you won't improve your pronunciation.", a: ["you practise speaking English every day, you won't improve your pronunciation.", "you practise speaking English every day, you will not improve your pronunciation."], vi: "Nếu bạn không luyện nói tiếng Anh mỗi ngày, bạn sẽ không cải thiện được phát âm." },
+          { q: "If you don't eat more vegetables, you won't stay healthy.", a: ["you eat more vegetables, you won't stay healthy.", "you eat more vegetables, you will not stay healthy."], vi: "Nếu bạn không ăn nhiều rau hơn, bạn sẽ không giữ được sức khỏe." },
+          { q: "If you don't turn off the lights, you will waste electricity.", a: ["you turn off the lights, you will waste electricity."], vi: "Nếu bạn không tắt đèn, bạn sẽ lãng phí điện." },
+          { q: "If you don't keep quiet, you will disturb the baby.", a: ["you keep quiet, you will disturb the baby."], vi: "Nếu bạn không giữ im lặng, bạn sẽ làm phiền em bé." },
+          { q: "If you don't bring your dictionary, you won't understand some new words.", a: ["you bring your dictionary, you won't understand some new words.", "you bring your dictionary, you will not understand some new words."], vi: "Nếu bạn không mang từ điển, bạn sẽ không hiểu một số từ mới." },
+          { q: "If you don't listen carefully, you won't understand the lesson.", a: ["you listen carefully, you won't understand the lesson.", "you listen carefully, you will not understand the lesson."], vi: "Nếu bạn không nghe giảng cẩn thận, bạn sẽ không hiểu bài." },
+          { q: "If you don't avoid staying up late, you will feel tired tomorrow.", a: ["you avoid staying up late, you will feel tired tomorrow."], vi: "Nếu bạn không tránh thức khuya, ngày mai bạn sẽ cảm thấy mệt." },
+          { q: "If you eat too much fast food, you will gain weight.", a: ["you eat too much fast food, you won't gain weight.", "you eat too much fast food, you will not gain weight."], vi: "Nếu bạn ăn quá nhiều đồ ăn nhanh, bạn sẽ tăng cân." },
+          { q: "If you don't limit your time playing computer games, you will have no time for homework.", a: ["you limit your time playing computer games, you will have no time for homework."], vi: "Nếu bạn không hạn chế thời gian chơi game, bạn sẽ không có thời gian làm bài tập." },
+          { q: "If you throw rubbish into the river, you will pollute the water.", a: ["you throw rubbish into the river, you won't pollute the water.", "you throw rubbish into the river, you will not pollute the water."], vi: "Nếu bạn vứt rác xuống sông, bạn sẽ làm ô nhiễm nguồn nước." },
+          { q: "If you don't remember to do your homework, your teacher will be angry.", a: ["you remember to do your homework, your teacher will be angry."], vi: "Nếu bạn không nhớ làm bài tập về nhà, giáo viên sẽ tức giận." },
+          { q: "If you don't respect other people's customs, you will offend them.", a: ["you respect other people's customs, you will offend them."], vi: "Nếu bạn không tôn trọng phong tục của người khác, bạn sẽ xúc phạm họ." },
+          { q: "If you don't ask your teacher for help, you won't understand this grammar point.", a: ["you ask your teacher for help, you won't understand this grammar point.", "you ask your teacher for help, you will not understand this grammar point."], vi: "Nếu bạn không nhờ giáo viên giúp đỡ, bạn sẽ không hiểu điểm ngữ pháp này." },
+          { q: "If you don't take part in community activities, you won't make new friends.", a: ["you take part in community activities, you won't make new friends.", "you take part in community activities, you will not make new friends."], vi: "Nếu bạn không tham gia hoạt động cộng đồng, bạn sẽ không có bạn mới." },
+          { q: "If we don't protect the environment, we will lose many natural resources.", a: ["we protect the environment, we will lose many natural resources."], vi: "Nếu chúng ta không bảo vệ môi trường, chúng ta sẽ mất nhiều tài nguyên thiên nhiên." },
+          { q: "If we don't plant more trees, the air will become more polluted.", a: ["we plant more trees, the air will become more polluted."], vi: "Nếu chúng ta không trồng thêm cây, không khí sẽ ngày càng ô nhiễm." },
+          { q: "If you waste food, you will have to buy more.", a: ["you waste food, you won't have to buy more.", "you waste food, you will not have to buy more."], vi: "Nếu bạn lãng phí thức ăn, bạn sẽ phải mua thêm." },
+          { q: "If you speak loudly in the library, you will disturb other readers.", a: ["you speak loudly in the library, you won't disturb other readers.", "you speak loudly in the library, you will not disturb other readers."], vi: "Nếu bạn nói to trong thư viện, bạn sẽ làm phiền người đọc khác." },
+          { q: "If you use your phone while studying, you won't concentrate on your lessons.", a: ["you use your phone while studying, you will concentrate on your lessons."], vi: "Nếu bạn dùng điện thoại khi học, bạn sẽ không tập trung vào bài học." },
+          { q: "If you don't check your answers carefully, you will lose marks.", a: ["you check your answers carefully, you will lose marks."], vi: "Nếu bạn không kiểm tra đáp án kỹ, bạn sẽ bị mất điểm." },
+          { q: "If you don't wear a helmet, you may get hurt in an accident.", a: ["you wear a helmet, you may get hurt in an accident."], vi: "Nếu bạn không đội mũ bảo hiểm, bạn có thể bị thương khi tai nạn." },
+          { q: "If you don't read more books, you won't improve your vocabulary.", a: ["you read more books, you won't improve your vocabulary.", "you read more books, you will not improve your vocabulary."], vi: "Nếu bạn không đọc nhiều sách hơn, bạn sẽ không cải thiện được từ vựng." },
+          { q: "If you don't help your parents with the housework, they will have to do everything themselves.", a: ["you help your parents with the housework, they will have to do everything themselves."], vi: "Nếu bạn không giúp bố mẹ việc nhà, họ sẽ phải tự làm mọi thứ." },
+          { q: "If you don't join the traditional festival, you won't learn much about local culture.", a: ["you join the traditional festival, you won't learn much about local culture.", "you join the traditional festival, you will not learn much about local culture."], vi: "Nếu bạn không tham gia lễ hội truyền thống, bạn sẽ không biết nhiều về văn hóa địa phương." },
+          { q: "If people cut down too many trees, many animals will lose their homes.", a: ["people cut down too many trees, many animals won't lose their homes.", "people cut down too many trees, many animals will not lose their homes."], vi: "Nếu con người chặt quá nhiều cây, nhiều loài vật sẽ mất nhà." },
+          { q: "If you make noise, the students will not be able to concentrate.", a: ["you make noise, the students will be able to concentrate."], vi: "Nếu bạn làm ồn, học sinh sẽ không thể tập trung." },
+          { q: "If you don't bring enough water, you will feel thirsty during the trip.", a: ["you bring enough water, you will feel thirsty during the trip."], vi: "Nếu bạn không mang đủ nước, bạn sẽ thấy khát trong chuyến đi." },
+          { q: "If you drive too fast, you may cause an accident.", a: ["you drive too fast, you may not cause an accident."], vi: "Nếu bạn lái xe quá nhanh, bạn có thể gây tai nạn." },
+          { q: "If you don't keep your room tidy, your parents will complain.", a: ["you keep your room tidy, your parents will complain."], vi: "Nếu bạn không giữ phòng gọn gàng, bố mẹ bạn sẽ phàn nàn." },
+          { q: "If you don't do your homework regularly, you won't get good marks.", a: ["you do your homework regularly, you won't get good marks.", "you do your homework regularly, you will not get good marks."], vi: "Nếu bạn không làm bài tập đều đặn, bạn sẽ không đạt điểm cao." },
+          { q: "If you spend too much time watching TV, you won't have time for outdoor activities.", a: ["you spend too much time watching TV, you will have time for outdoor activities."], vi: "Nếu bạn dành quá nhiều thời gian xem TV, bạn sẽ không có thời gian hoạt động ngoài trời." },
+          { q: "If you don't take care of your health, you may become ill.", a: ["you take care of your health, you may become ill."], vi: "Nếu bạn không chăm sóc sức khỏe, bạn có thể bị ốm." },
+          { q: "If you don't lock the door, someone may enter the house.", a: ["you lock the door, someone may enter the house."], vi: "Nếu bạn không khóa cửa, ai đó có thể vào nhà." },
+          { q: "If you don't learn about different ethnic groups, you won't understand their traditions.", a: ["you learn about different ethnic groups, you won't understand their traditions.", "you learn about different ethnic groups, you will not understand their traditions."], vi: "Nếu bạn không tìm hiểu về các dân tộc khác nhau, bạn sẽ không hiểu truyền thống của họ." },
+          { q: "If you litter in public places, the environment will become dirty.", a: ["you litter in public places, the environment won't become dirty.", "you litter in public places, the environment will not become dirty."], vi: "Nếu bạn xả rác nơi công cộng, môi trường sẽ trở nên bẩn thỉu." },
+          { q: "If you aren't friendly to your neighbours, you won't have a good relationship with them.", a: ["you are friendly to your neighbours, you won't have a good relationship with them.", "you are friendly to your neighbours, you will not have a good relationship with them."], vi: "Nếu bạn không thân thiện với hàng xóm, bạn sẽ không có quan hệ tốt với họ." },
+          { q: "If you don't prepare carefully for the exam, you won't get high marks.", a: ["you prepare carefully for the exam, you won't get high marks.", "you prepare carefully for the exam, you will not get high marks."], vi: "Nếu bạn không chuẩn bị kỹ cho kỳ thi, bạn sẽ không đạt điểm cao." },
+          { q: "If you use plastic bags too often, you will increase environmental pollution.", a: ["you use plastic bags too often, you won't increase environmental pollution.", "you use plastic bags too often, you will not increase environmental pollution."], vi: "Nếu bạn dùng túi ni-lông quá thường xuyên, bạn sẽ làm tăng ô nhiễm môi trường." },
+          { q: "If you don't follow the traffic rules, you may have an accident.", a: ["you follow the traffic rules, you may have an accident."], vi: "Nếu bạn không tuân thủ luật giao thông, bạn có thể gặp tai nạn." },
+          { q: "If you spend all your free time playing games, you won't have time to help your family.", a: ["you spend all your free time playing games, you will have time to help your family."], vi: "Nếu bạn dành hết thời gian rảnh chơi game, bạn sẽ không có thời gian giúp gia đình." },
+          { q: "If you don't practise the new words regularly, you will forget them.", a: ["you practise the new words regularly, you will forget them."], vi: "Nếu bạn không luyện từ mới thường xuyên, bạn sẽ quên chúng." }
+        ]
+      },
+
+      // ================= DẠNG 4: UNLESS -> IF =================
+      {
+        id: 4,
+        name: "Dạng 4: UNLESS → IF",
+        starter: "If",
+        formula: "Unless + S + V1(s/es), S + will + V0  ⇔  If + S + don't/doesn't + V0, S + will + V0",
+        items: [
+          { q: "Unless you hurry up, you will miss the bus.", a: ["you don't hurry up, you will miss the bus.", "you do not hurry up, you will miss the bus."], vi: "Trừ khi bạn nhanh lên, bạn sẽ lỡ xe buýt." },
+          { q: "Unless you study harder, you will fail the exam.", a: ["you don't study harder, you will fail the exam.", "you do not study harder, you will fail the exam."], vi: "Trừ khi bạn học chăm chỉ hơn, bạn sẽ trượt kỳ thi." },
+          { q: "Unless you get up early, you will be late for school.", a: ["you don't get up early, you will be late for school.", "you do not get up early, you will be late for school."], vi: "Trừ khi bạn dậy sớm, bạn sẽ bị muộn học." },
+          { q: "Unless you take an umbrella, you will get wet.", a: ["you don't take an umbrella, you will get wet.", "you do not take an umbrella, you will get wet."], vi: "Trừ khi bạn mang ô, bạn sẽ bị ướt." },
+          { q: "Unless you wear a warm coat, you will catch a cold.", a: ["you don't wear a warm coat, you will catch a cold.", "you do not wear a warm coat, you will catch a cold."], vi: "Trừ khi bạn mặc áo khoác ấm, bạn sẽ bị cảm lạnh." },
+          { q: "Unless you are careful, you will make mistakes.", a: ["you aren't careful, you will make mistakes.", "you are not careful, you will make mistakes."], vi: "Trừ khi bạn cẩn thận, bạn sẽ mắc lỗi." },
+          { q: "Unless you save your money, you will have nothing to spend.", a: ["you don't save your money, you will have nothing to spend.", "you do not save your money, you will have nothing to spend."], vi: "Trừ khi bạn tiết kiệm tiền, bạn sẽ chẳng có gì để tiêu." },
+          { q: "Unless you leave now, you will miss the train.", a: ["you don't leave now, you will miss the train.", "you do not leave now, you will miss the train."], vi: "Trừ khi bạn rời đi ngay, bạn sẽ lỡ chuyến tàu." },
+          { q: "Unless you follow the instructions, you will do the exercise incorrectly.", a: ["you don't follow the instructions, you will do the exercise incorrectly.", "you do not follow the instructions, you will do the exercise incorrectly."], vi: "Trừ khi bạn làm theo hướng dẫn, bạn sẽ làm bài tập sai." },
+          { q: "Unless you practise speaking English every day, you won't improve your pronunciation.", a: ["you don't practise speaking English every day, you won't improve your pronunciation.", "you do not practise speaking English every day, you will not improve your pronunciation."], vi: "Trừ khi bạn luyện nói tiếng Anh mỗi ngày, bạn sẽ không cải thiện được phát âm." },
+          { q: "Unless you eat more vegetables, you won't stay healthy.", a: ["you don't eat more vegetables, you won't stay healthy.", "you do not eat more vegetables, you will not stay healthy."], vi: "Trừ khi bạn ăn nhiều rau hơn, bạn sẽ không giữ được sức khỏe." },
+          { q: "Unless you turn off the lights, you will waste electricity.", a: ["you don't turn off the lights, you will waste electricity.", "you do not turn off the lights, you will waste electricity."], vi: "Trừ khi bạn tắt đèn, bạn sẽ lãng phí điện." },
+          { q: "Unless you keep quiet, you will disturb the baby.", a: ["you don't keep quiet, you will disturb the baby.", "you do not keep quiet, you will disturb the baby."], vi: "Trừ khi bạn giữ im lặng, bạn sẽ làm phiền em bé." },
+          { q: "Unless you bring your dictionary, you won't understand some new words.", a: ["you don't bring your dictionary, you won't understand some new words.", "you do not bring your dictionary, you will not understand some new words."], vi: "Trừ khi bạn mang từ điển, bạn sẽ không hiểu một số từ mới." },
+          { q: "Unless you listen carefully, you won't understand the lesson.", a: ["you don't listen carefully, you won't understand the lesson.", "you do not listen carefully, you will not understand the lesson."], vi: "Trừ khi bạn lắng nghe cẩn thận, bạn sẽ không hiểu bài." },
+          { q: "Unless you avoid staying up late, you will feel tired tomorrow.", a: ["you don't avoid staying up late, you will feel tired tomorrow.", "you do not avoid staying up late, you will feel tired tomorrow."], vi: "Trừ khi bạn tránh thức khuya, ngày mai bạn sẽ cảm thấy mệt." },
+          { q: "Unless you stop eating too much fast food, you will gain weight.", a: ["you don't stop eating too much fast food, you will gain weight.", "you do not stop eating too much fast food, you will gain weight."], vi: "Trừ khi bạn ngừng ăn quá nhiều đồ ăn nhanh, bạn sẽ tăng cân." },
+          { q: "Unless you limit your time playing computer games, you will have no time for homework.", a: ["you don't limit your time playing computer games, you will have no time for homework.", "you do not limit your time playing computer games, you will have no time for homework."], vi: "Trừ khi bạn hạn chế thời gian chơi game, bạn sẽ không có thời gian làm bài tập." },
+          { q: "Unless you stop throwing rubbish into the river, you will pollute the water.", a: ["you don't stop throwing rubbish into the river, you will pollute the water.", "you do not stop throwing rubbish into the river, you will pollute the water."], vi: "Trừ khi bạn ngừng vứt rác xuống sông, bạn sẽ làm ô nhiễm nguồn nước." },
+          { q: "Unless you remember to do your homework, your teacher will be angry.", a: ["you don't remember to do your homework, your teacher will be angry.", "you do not remember to do your homework, your teacher will be angry."], vi: "Trừ khi bạn nhớ làm bài tập về nhà, giáo viên của bạn sẽ tức giận." },
+          { q: "Unless you respect other people's customs, you will offend them.", a: ["you don't respect other people's customs, you will offend them.", "you do not respect other people's customs, you will offend them."], vi: "Trừ khi bạn tôn trọng phong tục của người khác, bạn sẽ xúc phạm họ." },
+          { q: "Unless you ask your teacher for help, you won't understand this grammar point.", a: ["you don't ask your teacher for help, you won't understand this grammar point.", "you do not ask your teacher for help, you will not understand this grammar point."], vi: "Trừ khi bạn nhờ giáo viên giúp đỡ, bạn sẽ không hiểu điểm ngữ pháp này." },
+          { q: "Unless you take part in community activities, you won't make new friends.", a: ["you don't take part in community activities, you won't make new friends.", "you do not take part in community activities, you will not make new friends."], vi: "Trừ khi bạn tham gia hoạt động cộng đồng, bạn sẽ không có bạn mới." },
+          { q: "Unless we protect the environment, we will lose many natural resources.", a: ["we don't protect the environment, we will lose many natural resources.", "we do not protect the environment, we will lose many natural resources."], vi: "Trừ khi chúng ta bảo vệ môi trường, chúng ta sẽ mất nhiều tài nguyên thiên nhiên." },
+          { q: "Unless we plant more trees, the air will become more polluted.", a: ["we don't plant more trees, the air will become more polluted.", "we do not plant more trees, the air will become more polluted."], vi: "Trừ khi chúng ta trồng thêm cây, không khí sẽ ngày càng ô nhiễm." },
+          { q: "Unless you stop wasting food, you will have to buy more.", a: ["you don't stop wasting food, you will have to buy more.", "you do not stop wasting food, you will have to buy more."], vi: "Trừ khi bạn ngừng lãng phí thức ăn, bạn sẽ phải mua thêm." },
+          { q: "Unless you stop speaking loudly in the library, you will disturb other readers.", a: ["you don't stop speaking loudly in the library, you will disturb other readers.", "you do not stop speaking loudly in the library, you will disturb other readers."], vi: "Trừ khi bạn ngừng nói to trong thư viện, bạn sẽ làm phiền độc giả khác." },
+          { q: "Unless you stop using your phone while studying, you won't concentrate on your lessons.", a: ["you don't stop using your phone while studying, you won't concentrate on your lessons.", "you do not stop using your phone while studying, you will not concentrate on your lessons."], vi: "Trừ khi bạn ngừng dùng điện thoại khi học, bạn sẽ không tập trung vào bài học." },
+          { q: "Unless you check your answers carefully, you will lose marks.", a: ["you don't check your answers carefully, you will lose marks.", "you do not check your answers carefully, you will lose marks."], vi: "Trừ khi bạn kiểm tra đáp án cẩn thận, bạn sẽ bị mất điểm." },
+          { q: "Unless you wear a helmet, you may get hurt in an accident.", a: ["you don't wear a helmet, you may get hurt in an accident.", "you do not wear a helmet, you may get hurt in an accident."], vi: "Trừ khi bạn đội mũ bảo hiểm, bạn có thể bị thương khi gặp tai nạn." },
+          { q: "Unless you read more books, you won't improve your vocabulary.", a: ["you don't read more books, you won't improve your vocabulary.", "you do not read more books, you will not improve your vocabulary."], vi: "Trừ khi bạn đọc nhiều sách hơn, bạn sẽ không cải thiện được từ vựng." },
+          { q: "Unless you help your parents with the housework, they will have to do everything themselves.", a: ["you don't help your parents with the housework, they will have to do everything themselves.", "you do not help your parents with the housework, they will have to do everything themselves."], vi: "Trừ khi bạn giúp bố mẹ việc nhà, họ sẽ phải tự làm mọi thứ." },
+          { q: "Unless you join the traditional festival, you won't learn much about local culture.", a: ["you don't join the traditional festival, you won't learn much about local culture.", "you do not join the traditional festival, you will not learn much about local culture."], vi: "Trừ khi bạn tham gia lễ hội truyền thống, bạn sẽ không biết nhiều về văn hóa địa phương." },
+          { q: "Unless people stop cutting down too many trees, many animals will lose their homes.", a: ["people don't stop cutting down too many trees, many animals will lose their homes.", "people do not stop cutting down too many trees, many animals will lose their homes."], vi: "Trừ khi con người ngừng chặt quá nhiều cây, nhiều loài vật sẽ mất nơi ở." },
+          { q: "Unless you stop making noise, the students will not be able to concentrate.", a: ["you don't stop making noise, the students will not be able to concentrate.", "you do not stop making noise, the students won't be able to concentrate."], vi: "Trừ khi bạn ngừng làm ồn, học sinh sẽ không thể tập trung." },
+          { q: "Unless you bring enough water, you will feel thirsty during the trip.", a: ["you don't bring enough water, you will feel thirsty during the trip.", "you do not bring enough water, you will feel thirsty during the trip."], vi: "Trừ khi bạn mang đủ nước, bạn sẽ thấy khát trong chuyến đi." },
+          { q: "Unless you stop driving too fast, you may cause an accident.", a: ["you don't stop driving too fast, you may cause an accident.", "you do not stop driving too fast, you may cause an accident."], vi: "Trừ khi bạn ngừng lái xe quá nhanh, bạn có thể gây tai nạn." },
+          { q: "Unless you keep your room tidy, your parents will complain.", a: ["you don't keep your room tidy, your parents will complain.", "you do not keep your room tidy, your parents will complain."], vi: "Trừ khi bạn giữ phòng gọn gàng, bố mẹ bạn sẽ phàn nàn." },
+          { q: "Unless you do your homework regularly, you won't get good marks.", a: ["you don't do your homework regularly, you won't get good marks.", "you do not do your homework regularly, you will not get good marks."], vi: "Trừ khi bạn làm bài tập đều đặn, bạn sẽ không đạt điểm cao." },
+          { q: "Unless you stop spending too much time watching TV, you won't have time for outdoor activities.", a: ["you don't stop spending too much time watching TV, you won't have time for outdoor activities.", "you do not stop spending too much time watching TV, you will not have time for outdoor activities."], vi: "Trừ khi bạn ngừng dành quá nhiều thời gian xem TV, bạn sẽ không có thời gian cho hoạt động ngoài trời." },
+          { q: "Unless you take care of your health, you may become ill.", a: ["you don't take care of your health, you may become ill.", "you do not take care of your health, you may become ill."], vi: "Trừ khi bạn chăm sóc sức khỏe, bạn có thể bị ốm." },
+          { q: "Unless you remember to lock the door, someone may enter the house.", a: ["you don't remember to lock the door, someone may enter the house.", "you do not remember to lock the door, someone may enter the house."], vi: "Trừ khi bạn nhớ khóa cửa, ai đó có thể vào nhà." },
+          { q: "Unless you learn about different ethnic groups, you won't understand their traditions.", a: ["you don't learn about different ethnic groups, you won't understand their traditions.", "you do not learn about different ethnic groups, you will not understand their traditions."], vi: "Trừ khi bạn tìm hiểu về các dân tộc khác nhau, bạn sẽ không hiểu truyền thống của họ." },
+          { q: "Unless you stop littering in public places, the environment will become dirty.", a: ["you don't stop littering in public places, the environment will become dirty.", "you do not stop littering in public places, the environment will become dirty."], vi: "Trừ khi bạn ngừng xả rác nơi công cộng, môi trường sẽ trở nên bẩn thỉu." },
+          { q: "Unless you are friendly to your neighbours, you won't have a good relationship with them.", a: ["you aren't friendly to your neighbours, you won't have a good relationship with them.", "you are not friendly to your neighbours, you will not have a good relationship with them."], vi: "Trừ khi bạn thân thiện với hàng xóm, bạn sẽ không có quan hệ tốt với họ." },
+          { q: "Unless you prepare carefully for the exam, you won't get high marks.", a: ["you don't prepare carefully for the exam, you won't get high marks.", "you do not prepare carefully for the exam, you will not get high marks."], vi: "Trừ khi bạn chuẩn bị kỹ cho kỳ thi, bạn sẽ không đạt điểm cao." },
+          { q: "Unless you stop using plastic bags too often, you will increase environmental pollution.", a: ["you don't stop using plastic bags too often, you will increase environmental pollution.", "you do not stop using plastic bags too often, you will increase environmental pollution."], vi: "Trừ khi bạn ngừng dùng túi ni-lông quá thường xuyên, bạn sẽ làm tăng ô nhiễm môi trường." },
+          { q: "Unless you follow the traffic rules, you may have an accident.", a: ["you don't follow the traffic rules, you may have an accident.", "you do not follow the traffic rules, you may have an accident."], vi: "Trừ khi bạn tuân thủ luật giao thông, bạn có thể gặp tai nạn." },
+          { q: "Unless you stop spending all your free time playing games, you won't have time to help your family.", a: ["you don't stop spending all your free time playing games, you won't have time to help your family.", "you do not stop spending all your free time playing games, you will not have time to help your family."], vi: "Trừ khi bạn ngừng dành hết thời gian rảnh chơi game, bạn sẽ không có thời gian giúp gia đình." },
+          { q: "Unless you practise the new words regularly, you will forget them.", a: ["you don't practise the new words regularly, you will forget them.", "you do not practise the new words regularly, you will forget them."], vi: "Trừ khi bạn ôn từ mới thường xuyên, bạn sẽ quên chúng." }
+        ]
+      }
+    ];
+
+    // App State
+    let currentType = 0; // 0..3
+    let currentIndex = 0; // 0..49
+    let showHelper = false;
+    // Store student progress: { "0-0": { userText: "...", isCorrect: true }, ... }
+    let progress = {};
+
+    // Load saved progress safely
+    try {
+      const saved = localStorage.getItem("rewrite_eng8_progress");
+      if (saved) progress = JSON.parse(saved);
+    } catch (e) {}
+
+    // DOM Elements
+    const tabEls = [0, 1, 2, 3].map(i => document.getElementById(`tab-${i}`));
+    const typeLabel = document.getElementById("typeLabel");
+    const counterBadge = document.getElementById("counterBadge");
+    const scoreBadge = document.getElementById("scoreBadge");
+    const questionText = document.getElementById("questionText");
+    const starterWord = document.getElementById("starterWord");
+    const answerInput = document.getElementById("answerInput");
+    const resultBox = document.getElementById("resultBox");
+    const resultStatus = document.getElementById("resultStatus");
+    const correctAnswerText = document.getElementById("correctAnswerText");
+    const helperBox = document.getElementById("helperBox");
+    const helperBtn = document.getElementById("helperBtn");
+    const viTranslation = document.getElementById("viTranslation");
+    const formulaText = document.getElementById("formulaText");
+    const backBtn = document.getElementById("backBtn");
+    const nextBtn = document.getElementById("nextBtn");
+
+    // Normalize English answer for flexible grading
+    function normalizeAnswer(str, starter) {
+      let s = str.trim().toLowerCase();
+      // Remove starter word if user accidentally typed "If ..." or "Unless ..."
+      const st = starter.toLowerCase();
+      if (s.startsWith(st + " ")) {
+        s = s.slice(st.length + 1).trim();
+      }
+      // Normalize curly apostrophes to straight
+      s = s.replace(/[’‘]/g, "'");
+      // Expand common contractions so both "don't" and "do not", "won't" and "will not", "aren't" and "are not" match
+      s = s
+        .replace(/\bdon't\b/g, "do not")
+        .replace(/\bdoesn't\b/g, "does not")
+        .replace(/\bwon't\b/g, "will not")
+        .replace(/\baren't\b/g, "are not")
+        .replace(/\bisn't\b/g, "is not")
+        .replace(/\bcan't\b/g, "cannot");
+      // Remove punctuation (commas, periods, extra spaces)
+      s = s.replace(/[.,!?;:]+/g, "").replace(/\s+/g, " ").trim();
+      return s;
+    }
+
+    function updateScoreBadge() {
+      let correctCount = 0;
+      for (const key in progress) {
+        if (progress[key] && progress[key].isCorrect) correctCount++;
+      }
+      scoreBadge.textContent = `Đúng: ${correctCount}/200`;
+    }
+
+    function render() {
+      const group = RAW_DATA[currentType];
+      const item = group.items[currentIndex];
+      const key = `${currentType}-${currentIndex}`;
+      const savedState = progress[key];
+
+      // Update active tab styling
+      tabEls.forEach((btn, idx) => {
+        if (idx === currentType) {
+          btn.className = "btn-3d btn-blue py-1.5 px-1 rounded-xl text-[11px] sm:text-xs font-extrabold text-center truncate";
+        } else {
+          btn.className = "btn-3d btn-slate py-1.5 px-1 rounded-xl text-[11px] sm:text-xs font-bold text-center truncate opacity-85";
+        }
+      });
+
+      // Header badges & labels
+      typeLabel.textContent = group.name;
+      counterBadge.textContent = `Câu ${currentIndex + 1}/50`;
+      questionText.textContent = `${currentIndex + 1}. ${item.q}`;
+      starterWord.textContent = group.starter;
+
+      // Helper content
+      viTranslation.textContent = item.vi;
+      formulaText.textContent = group.formula;
+      if (showHelper) {
+        helperBox.classList.remove("hidden");
+        helperBtn.classList.add("ring-2", "ring-amber-600");
+      } else {
+        helperBox.classList.add("hidden");
+        helperBtn.classList.remove("ring-2", "ring-amber-600");
+      }
+
+      // Restore input & result if previously answered
+      if (savedState) {
+        answerInput.value = savedState.userText || "";
+        showResult(savedState.isCorrect, group.starter, item.a[0]);
+      } else {
+        answerInput.value = "";
+        resultBox.classList.add("hidden");
+      }
+
+      // Back / Next button states
+      backBtn.style.opacity = currentIndex === 0 ? "0.5" : "1";
+      nextBtn.style.opacity = currentIndex === 49 ? "0.5" : "1";
+
+      updateScoreBadge();
+    }
+
+    function showResult(isCorrect, starter, canonicalAnswer) {
+      resultBox.classList.remove("hidden");
+      if (isCorrect) {
+        resultBox.className = "rounded-2xl p-2.5 text-xs sm:text-sm border bg-emerald-50 border-emerald-300 text-emerald-900";
+        resultStatus.innerHTML = `<span class="text-emerald-600 text-base">✔</span> <span>Chính xác! Làm tốt lắm.</span>`;
+        correctAnswerText.innerHTML = `<span class="text-emerald-700 font-bold">Đáp án:</span> ${starter} ${canonicalAnswer}`;
+      } else {
+        resultBox.className = "rounded-2xl p-2.5 text-xs sm:text-sm border bg-rose-50 border-rose-300 text-rose-900";
+        resultStatus.innerHTML = `<span class="text-rose-600 text-base">✘</span> <span>Chưa chính xác. Xem đáp án chuẩn:</span>`;
+        correctAnswerText.innerHTML = `<span class="text-rose-700 font-bold">Đáp án đúng:</span> ${starter} ${canonicalAnswer}`;
+      }
+    }
+
+    function checkAnswer() {
+      const group = RAW_DATA[currentType];
+      const item = group.items[currentIndex];
+      const rawUser = answerInput.value;
+
+      const userNorm = normalizeAnswer(rawUser, group.starter);
+      const isCorrect = userNorm.length > 0 && item.a.some(ans => normalizeAnswer(ans, group.starter) === userNorm);
+
+      const key = `${currentType}-${currentIndex}`;
+      progress[key] = {
+        userText: rawUser,
+        isCorrect: isCorrect
+      };
+
+      try {
+        localStorage.setItem("rewrite_eng8_progress", JSON.stringify(progress));
+      } catch (e) {}
+
+      showResult(isCorrect, group.starter, item.a[0]);
+      updateScoreBadge();
+    }
+
+    function clearInput() {
+      const key = `${currentType}-${currentIndex}`;
+      delete progress[key];
+      try {
+        localStorage.setItem("rewrite_eng8_progress", JSON.stringify(progress));
+      } catch (e) {}
+      answerInput.value = "";
+      resultBox.classList.add("hidden");
+      answerInput.focus();
+      updateScoreBadge();
+    }
+
+    function toggleHelper() {
+      showHelper = !showHelper;
+      if (showHelper) {
+        helperBox.classList.remove("hidden");
+        helperBtn.classList.add("ring-2", "ring-amber-600");
+      } else {
+        helperBox.classList.add("hidden");
+        helperBtn.classList.remove("ring-2", "ring-amber-600");
+      }
+    }
+
+    function selectType(typeIdx) {
+      currentType = typeIdx;
+      currentIndex = 0;
+      render();
+    }
+
+    function prevQuestion() {
+      if (currentIndex > 0) {
+        currentIndex--;
+        render();
+      }
+    }
+
+    function nextQuestion() {
+      if (currentIndex < 49) {
+        currentIndex++;
+        render();
+      }
+    }
+
+    // Enter key submits CHECK
+    answerInput.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        checkAnswer();
+      }
+    });
+
+    // Quick Jump Modal Functions
+    function openJumpModal() {
+      const grid = document.getElementById("jumpGrid");
+      grid.innerHTML = "";
+      for (let i = 0; i < 50; i++) {
+        const key = `${currentType}-${i}`;
+        const st = progress[key];
+        const btn = document.createElement("button");
+        btn.textContent = i + 1;
+        let colorClass = "bg-slate-100 text-slate-700 border-slate-200";
+        if (st) {
+          colorClass = st.isCorrect
+            ? "bg-emerald-500 text-white border-emerald-600"
+            : "bg-rose-500 text-white border-rose-600";
+        }
+        if (i === currentIndex) {
+          colorClass += " ring-2 ring-blue-500 font-extrabold";
+        }
+        btn.className = `py-1.5 rounded-lg text-xs font-bold border ${colorClass}`;
+        btn.onclick = () => {
+          currentIndex = i;
+          closeJumpModal();
+          render();
+        };
+        grid.appendChild(btn);
+      }
+      document.getElementById("jumpModal").classList.remove("hidden");
+    }
+
+    function closeJumpModal() {
+      document.getElementById("jumpModal").classList.add("hidden");
+    }
+
+    // Initialize app on load
+    window.onload = function () {
+      render();
+    };
+  </script>
+</body>
+</html>
